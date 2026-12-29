@@ -47,3 +47,5 @@ That is the real reason we are here. We stand at the frontier of technology not 
 ---
 
 <sub>*A philosophical and systems-thinking lens for modern clarity. Not medical, psychological, or religious advice.*</sub>
+---
+**Further Reading:** [First Principles & FAQ (v1.1)](./FIRST_PRINCIPLES.md)
